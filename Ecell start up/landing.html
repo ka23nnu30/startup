@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Cell | College Entrepreneurship Hub</title>
+  <meta name="description" content="E-Cell is the flagship student-run entrepreneurship cell giving campus founders mentorship, funding access, and pitch platforms.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Effects -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="landing.html" class="brand">
+        <span class="brand-mark">⚡</span>
+        <span>
+          <span class="brand-name">E-Cell</span>
+          <span class="brand-sub">Entrepreneurship Hub</span>
+        </span>
+      </a>
+
+      <nav class="links" id="navLinks">
+        <a href="#about" class="active">About</a>
+        <a href="#events">Events</a>
+        <a href="#team">Team</a>
+        <a href="startups.html">Startups</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <button class="theme-toggle" aria-label="Toggle Theme" id="themeBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <a href="register.html" class="btn btn-ghost">Register</a>
+        <a href="register.html" class="btn btn-primary">Join Cohort</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-wrapper">
+      <div class="hero">
+        <div class="reveal active">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            Applications open for 2026 cohort
+          </div>
+
+          <h1 class="hero-title">
+            Where student ideas turn into <em>real ventures</em>
+          </h1>
+
+          <p class="hero-desc">
+            E-Cell is the college's premier entrepreneurship hub — offering pitch nights, 1-on-1 founder mentorship, seed funding access, and a passionate campus community.
+          </p>
+
+          <div class="hero-actions">
+            <a href="register.html" class="btn btn-primary">
+              Register for Pitch Night
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="startups.html" class="btn btn-ghost">Browse Student Startups</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong class="stat-number" data-target="60" data-suffix="+">0</strong>
+              <span>Startups Incubated</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-number" data-target="1200" data-suffix="+">0</strong>
+              <span>Active Members</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-number" data-target="18" data-suffix="+">0</strong>
+              <span>Annual Events</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO VISUAL CARD -->
+        <div class="hero-visual reveal reveal-delay-2 tilt-card">
+          <div class="hero-visual-bg"></div>
+          <div class="hero-card">
+            <span class="tag">Flagship Event</span>
+            <h3>Startup Pitch Competition 2026</h3>
+            <p>21 Sept • Innovation Auditorium • Prize Pool ₹11 Lakhs</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE TICKER -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee">
+        <span>BUILD FAST</span>
+        <span>TALK TO USERS</span>
+        <span>SHIP THE MVP</span>
+        <span>FUND THE VISION</span>
+        <span>ITERATE WEEKLY</span>
+        <span>PITCH WITH PROOF</span>
+        <span>BUILD FAST</span>
+        <span>TALK TO USERS</span>
+        <span>SHIP THE MVP</span>
+        <span>FUND THE VISION</span>
+        <span>ITERATE WEEKLY</span>
+        <span>PITCH WITH PROOF</span>
+      </div>
+    </div>
+
+    <!-- ABOUT & PILLARS SECTION -->
+    <section class="about" id="about">
+      <div class="section-inner">
+        <div class="about-grid">
+          <div class="reveal">
+            <span class="section-tag">About E-Cell</span>
+            <h2>Run by students, for students building something real.</h2>
+            <p>
+              The Entrepreneurship Cell is a student-run body that gives founders on campus the resources big accelerators give startups: direct 1:1 mentorship, investor intros, hands-on workshops, and a stage to pitch on.
+            </p>
+            <p>
+              Whether you have a fully built SaaS product or an idea scribbled in a notebook, E-Cell is where you find your co-founder, your first 100 users, or your seed funding.
+            </p>
+          </div>
+
+          <div class="pillars reveal reveal-delay-2">
+            <div class="pillar-card tilt-card">
+              <div class="pillar-header">
+                <span class="pillar-num">01</span>
+                <div class="pillar-icon">💡</div>
+              </div>
+              <h4>Mentorship</h4>
+              <p>1:1 sessions with industry founders & alumni mentors every month.</p>
+            </div>
+
+            <div class="pillar-card tilt-card">
+              <div class="pillar-header">
+                <span class="pillar-num">02</span>
+                <div class="pillar-icon">💰</div>
+              </div>
+              <h4>Funding Access</h4>
+              <p>Direct intros to alumni angel networks and seed fund partners.</p>
+            </div>
+
+            <div class="pillar-card tilt-card">
+              <div class="pillar-header">
+                <span class="pillar-num">03</span>
+                <div class="pillar-icon">🛠️</div>
+              </div>
+              <h4>Workshops</h4>
+              <p>Hands-on bootcamps on product building, GTM, and term sheets.</p>
+            </div>
+
+            <div class="pillar-card tilt-card">
+              <div class="pillar-header">
+                <span class="pillar-num">04</span>
+                <div class="pillar-icon">🤝</div>
+              </div>
+              <h4>Community</h4>
+              <p>1,200+ passionate student builders across all departments.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS CALENDAR SECTION -->
+    <section id="events">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-tag">On the calendar</span>
+            <h2>Upcoming Flagship Events</h2>
+          </div>
+          <a href="register.html" class="btn btn-ghost">View All & Register</a>
+        </div>
+
+        <div class="events-grid">
+          <div class="event-card tilt-card reveal reveal-delay-1">
+            <div>
+              <span class="stamp stamp-flagship">Flagship</span>
+              <div class="event-date">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                21 SEP 2026 • 5:00 PM
+              </div>
+              <h3>Startup Pitch Competition</h3>
+              <p>6-minute pitches in front of angel investors. ₹11 Lakhs prize pool for top 3 teams.</p>
+            </div>
+            <a href="register.html" class="event-link">
+              Register your team &rarr;
+            </a>
+          </div>
+
+          <div class="event-card tilt-card reveal reveal-delay-2">
+            <div>
+              <span class="stamp stamp-workshop">Workshop</span>
+              <div class="event-date">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                05 OCT 2026 • 4:00 PM
+              </div>
+              <h3>Fundraising 101 Masterclass</h3>
+              <p>Founder-led teardown of term sheets, valuation models, and pitch deck structures.</p>
+            </div>
+            <a href="#contact" class="event-link">
+              Reserve a seat &rarr;
+            </a>
+          </div>
+
+          <div class="event-card tilt-card reveal reveal-delay-3">
+            <div>
+              <span class="stamp stamp-mixer">Mixer</span>
+              <div class="event-date">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                19 OCT 2026 • 6:30 PM
+              </div>
+              <h3>Founders' Networking Dinner</h3>
+              <p>An exclusive informal evening to meet student founders, swap tech stacks, and find co-founders.</p>
+            </div>
+            <a href="#contact" class="event-link">
+              Reserve a seat &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE TEAM SECTION -->
+    <section id="team" class="about">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-tag">The people behind it</span>
+            <h2>Core Student Leadership</h2>
+          </div>
+          <p>Dedicated student leaders managing mentorship, startup incubation, and campus events.</p>
+        </div>
+
+        <div class="team-grid">
+          <div class="team-card tilt-card reveal reveal-delay-1">
+            <div class="team-photo">RK</div>
+            <h4>Rhea Kapoor</h4>
+            <span>President</span>
+          </div>
+
+          <div class="team-card tilt-card reveal reveal-delay-2">
+            <div class="team-photo">AV</div>
+            <h4>Arjun Verma</h4>
+            <span>VP, Events</span>
+          </div>
+
+          <div class="team-card tilt-card reveal reveal-delay-3">
+            <div class="team-photo">SN</div>
+            <h4>Sana Nair</h4>
+            <span>VP, Partnerships</span>
+          </div>
+
+          <div class="team-card tilt-card reveal reveal-delay-4">
+            <div class="team-photo">DK</div>
+            <h4>Dev Khanna</h4>
+            <span>Tech Lead</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section>
+      <div class="section-inner">
+        <div class="cta-band reveal">
+          <h2>Have an idea? Bring it to E-Cell.</h2>
+          <p>Join 1,200+ student members getting mentorship, funding access, and a stage to pitch on. No experience required — just an idea worth building.</p>
+          <div class="cta-actions">
+            <a href="register.html" class="btn btn-primary">Register for Pitch Night &rarr;</a>
+            <a href="#contact" class="btn btn-ghost">Become a Member</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-tag">Get in touch</span>
+            <h2>Contact E-Cell Team</h2>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="contact-info-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <p>ecell@college.edu</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>Location</h4>
+                <p>Room 214, Student Activity Centre</p>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">📸</div>
+              <div>
+                <h4>Instagram</h4>
+                <p>@ecell.college</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal reveal-delay-2" id="contactForm" novalidate>
+            <div class="field">
+              <label for="cname">Your Name</label>
+              <input type="text" id="cname" placeholder="John Doe">
+              <p class="error-msg">Please enter your name.</p>
+            </div>
+
+            <div class="field">
+              <label for="cemail">Email Address</label>
+              <input type="email" id="cemail" placeholder="you@example.com">
+              <p class="error-msg">Please enter a valid email address.</p>
+            </div>
+
+            <div class="field">
+              <label for="cmessage">Message</label>
+              <textarea id="cmessage" placeholder="Tell us about your startup idea or question..."></textarea>
+              <div class="char-counter" id="charCounter">0 / 500 characters</div>
+              <p class="error-msg">Message should be at least 10 characters.</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <a href="landing.html" class="brand">
+        <span class="brand-mark">⚡</span>
+        <span class="brand-name">E-Cell</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#events">Events</a>
+        <a href="startups.html">Startups</a>
+        <a href="register.html">Register</a>
+      </div>
+
+      <span class="footer-note">© 2026 E-CELL • WEB & TECH TASK</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
